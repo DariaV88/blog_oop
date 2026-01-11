@@ -1,0 +1,63 @@
+[2025-06-03 01:25:19] Error: Array to string conversion
+File: C:\OSPanel\home\mvc.loc\core\Database.php
+Line: 24
+================
+[2025-06-03 01:25:22] Error: Array to string conversion
+File: C:\OSPanel\home\mvc.loc\core\Database.php
+Line: 24
+================
+[2025-06-03 01:25:27] Error: Trying to access array offset on value of type bool
+File: C:\OSPanel\home\mvc.loc\core\Router.php
+Line: 63
+================
+[2025-06-03 01:25:40] Error: Array to string conversion
+File: C:\OSPanel\home\mvc.loc\core\Database.php
+Line: 24
+================
+[2025-12-19 19:45:58] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 19:48:18] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 19:49:11] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 19:50:43] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 19:51:06] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 19:51:20] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 19:51:30] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:01:05] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:01:17] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:01:32] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:01:39] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:02:35] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:03:02] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:03:34] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:04:04] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:04:12] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:09:43] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:09:48] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:12:12] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:23:39] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:24:23] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:24:32] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:24:45] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:25:43] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:27:00] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:27:20] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:28:44] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:30:20] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:33:32] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:34:56] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:36:34] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:38:28] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:43:01] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:43:15] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:46:12] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:46:52] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:46:54] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:47:22] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:47:42] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:49:39] DB Error: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for MySQL-8.0 failed: Name or service not known
+[2025-12-19 20:49:56] DB Error: SQLSTATE[HY000] [2019] Unknown character set
+[2025-12-19 20:49:58] DB Error: SQLSTATE[HY000] [2019] Unknown character set
+[2025-12-19 20:50:19] DB Error: SQLSTATE[HY000] [2019] Unknown character set
+[2025-12-19 20:50:40] DB Error: SQLSTATE[HY000] [2019] Unknown character set
+[2025-12-19 20:52:41] DB Error: SQLSTATE[HY000] [2019] Unknown character set
+[2025-12-22 21:00:41] DB Error: SQLSTATE[HY000] [2019] Unknown character set
+[2025-12-22 21:04:12] DB Error: SQLSTATE[HY000] [2019] Unknown character set
